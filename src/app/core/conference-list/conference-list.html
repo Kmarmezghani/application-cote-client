@@ -4,27 +4,20 @@
     <div>
             <input type="text" placeholder="taper le titre" [(ngModel)]="searchItem">
     </div>
-    @for(conf of search();track conf.id){
-        @if(conf.nbPlaces>0)
+    @for (conf of search();track conf.id){
+        @if (conf.nbPlaces>0)
         {
-    <div class="card" style="width: 18rem;">
-  <img src="{{conf.imageUrl}}" class="card-img-top" alt="conf image">
-  <div class="card-body">
-    <h5 class="card-title">{{conf.titre | uppercase}}</h5>
-    <p class="card-text">{{conf.category}}</p>
-    <p>{{conf.date| date:'dd-MM-yyyy'}}</p>
-    <a href="#" class="btn btn-primary" (click)="addToFavorite(conf)">add to favorite</a>
-  </div>
-</div>}
+            <app-card [confCard]="conf" (addFav)="addToFavorite($event)" (addLike)="liker($event)"></app-card>
+    }
     }
     @empty {
         <h2>aucune conference n'est disponible pour le moment</h2>
     }
 </div>
-<div>
+<div> 
     <ul>
         @for(fconf of favoriteList();track fconf.id){
-            <li>{{fconf.titre}}</li>
+            <app-favorite [favConf]="fconf"></app-favorite>
         }
     </ul>
 </div>

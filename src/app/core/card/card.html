@@ -1,0 +1,10 @@
+<div class="card" style="width: 18rem;">
+  <img src="{{confCard().imageUrl}}" class="card-img-top" alt="conf image">
+  <div class="card-body">
+    <h5 class="card-title">{{confCard().titre | uppercase}}</h5>
+    <p class="card-text">{{confCard().category}}</p>
+    <p>{{confCard().date| date:'dd-MM-yyyy'}}</p>
+    <a  class="btn btn-primary" (click)="addFav.emit(confCard())">add to favorite</a>
+     <a class="btn btn-primary" (click)="addLike.emit(confCard().id)">liker{{confCard().nbLikes}}</a>
+  </div>
+</div>
