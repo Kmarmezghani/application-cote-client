@@ -1,0 +1,29 @@
+{
+ "conferences": [
+  {
+   "titre": "testtttt",
+   "description": "hhhhhhhhhhhhhhhhh",
+   "date": "2026-10-31",
+   "lieu": "bizerte",
+   "prix": 200,
+   "imageUrl": "images/event.png",
+   "nbPlaces": 10,
+   "category": "seminaire",
+   "nbLikes": "0",
+   "id": "7606"
+  },
+  {
+   "titre": "araina",
+   "description": "hhhhhhhhhhhhhhhhh",
+   "date": "2026-10-31",
+   "lieu": "bizerte",
+   "prix": 200,
+   "imageUrl": "images/event.png",
+   "nbPlaces": 10,
+   "category": "workshop",
+   "nbLikes": "10",
+   "id": "7606"
+  }
+ ],
+ "users":[{}]
+}

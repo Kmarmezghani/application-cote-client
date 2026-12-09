@@ -6,5 +6,7 @@
     <p>{{confCard().date| date:'dd-MM-yyyy'}}</p>
     <a  class="btn btn-primary" (click)="addFav.emit(confCard())">add to favorite</a>
      <a class="btn btn-primary" (click)="addLike.emit(confCard().id)">liker{{confCard().nbLikes}}</a>
+      <!--<a class="btn btn-primary" routerLink="/conferences/{{confCard().id}}">Details</a>-->
+      <a class="btn btn-primary" [routerLink]="['/conferences/',confCard().id]">Details</a>
   </div>
 </div>
